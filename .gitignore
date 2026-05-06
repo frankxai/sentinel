@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# build
+dist/
+build/
+.turbo/
+.next/
+
+# logs
+*.log
+npm-debug.log*
+
+# editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# tauri
+src-tauri/target/
+
+# local-only data
+data/cache/
+data/.tmp/
+
+# secrets
+*.pem
+*.key
+
+# os
+.AppleDouble
+.LSOverride

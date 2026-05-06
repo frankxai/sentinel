@@ -1,0 +1,76 @@
+name: Sentinel — daily scan
+
+on:
+  schedule:
+    # 06:00 UTC daily — quiet hour for most APIs
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "Specific site id (default: all)"
+        required: false
+        default: ""
+
+jobs:
+  scan:
+    name: Scan + brief + commit
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install (no required deps for v0.1)
+        run: npm install --no-audit --no-fund || true
+
+      - name: Doctor
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_TEAM_ID: ${{ secrets.VERCEL_TEAM_ID }}
+          GITHUB_TOKEN: ${{ secrets.GH_PAT_FOR_SENTINEL }}
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node packages/cli/bin/sentinel.mjs doctor
+
+      - name: Scan
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_TEAM_ID: ${{ secrets.VERCEL_TEAM_ID }}
+          GITHUB_TOKEN: ${{ secrets.GH_PAT_FOR_SENTINEL }}
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.site }}" ]; then
+            node packages/cli/bin/sentinel.mjs scan --site "${{ github.event.inputs.site }}"
+          else
+            node packages/cli/bin/sentinel.mjs scan --all
+          fi
+
+      - name: Brief
+        run: node packages/cli/bin/sentinel.mjs brief
+
+      - name: Commit snapshots
+        run: |
+          git config user.name "sentinel-bot"
+          git config user.email "sentinel@frankx.ai"
+          git add data/snapshots data/briefs data/findings 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sentinel): daily scan $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No new snapshots — skipping commit."
+          fi
+
+      - name: Upload brief as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: sentinel-brief-${{ github.run_id }}
+          path: data/briefs/*.md
+          retention-days: 90

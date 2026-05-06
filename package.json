@@ -1,0 +1,46 @@
+{
+  "name": "@frankxai/sentinel",
+  "version": "0.1.0",
+  "description": "A standing AI agency for creator portfolios. Sensors, judges, synthesizers, and surfaces — measuring excellence across every property you ship.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Frank Riemer <friemerx@gmail.com>",
+  "homepage": "https://github.com/frankxai/sentinel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frankxai/sentinel.git"
+  },
+  "keywords": [
+    "observability",
+    "core-web-vitals",
+    "lighthouse",
+    "seo",
+    "ai-citation",
+    "creator-portfolio",
+    "vercel",
+    "claude",
+    "mcp"
+  ],
+  "bin": {
+    "sentinel": "./packages/cli/bin/sentinel.mjs"
+  },
+  "scripts": {
+    "scan": "node packages/cli/bin/sentinel.mjs scan",
+    "scan:all": "node packages/cli/bin/sentinel.mjs scan --all",
+    "status": "node packages/cli/bin/sentinel.mjs status",
+    "brief": "node packages/cli/bin/sentinel.mjs brief",
+    "audit": "node packages/cli/bin/sentinel.mjs audit",
+    "mcp": "node packages/mcp/sentinel-mcp.mjs",
+    "test": "node --test packages/**/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
