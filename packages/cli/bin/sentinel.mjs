@@ -65,6 +65,8 @@ ${colors.bold('Commands:')}
   ${colors.cyan('audit')}     Run judges against latest snapshot
               ${colors.dim('--site <id>      required')}
               ${colors.dim('--judge <id>     specific judge (default: all)')}
+              ${colors.dim('--autonomous     call Claude API directly (needs ANTHROPIC_API_KEY)')}
+              ${colors.dim('--model <id>     model override (default: claude-sonnet-4-6)')}
   ${colors.cyan('brief')}     Synthesize daily Markdown brief
               ${colors.dim('--date YYYY-MM-DD')}
   ${colors.cyan('sites')}     List configured sites
@@ -183,6 +185,58 @@ async function runSensorsForSite(site, sensorIds) {
       }
     })());
   }
+  if (sensorIds.includes('sitemap')) {
+    tasks.push((async () => {
+      log.info(`  sitemap …`);
+      const data = await sensors.collectSitemap({ host: site.host, criticalRoutes: site.criticalRoutes });
+      await writeSnapshot({ siteId: site.id, dimension: 'sitemap', data, date });
+      if (data.missing) log.warn(`  sitemap → missing (${data.reason})`);
+      else log.ok(`  sitemap → ${data.urlCount ?? 0} URLs · ${data.missingFromSitemap?.length ?? 0} critical routes missing`);
+    })());
+  }
+  if (sensorIds.includes('robots')) {
+    tasks.push((async () => {
+      log.info(`  robots …`);
+      const data = await sensors.collectRobots({ host: site.host });
+      await writeSnapshot({ siteId: site.id, dimension: 'robots', data, date });
+      if (data.missing) log.warn(`  robots → missing (HTTP ${data.status})`);
+      else log.ok(`  robots → ${data.summary?.allowed ?? 0} allowed · ${data.summary?.blocked ?? 0} blocked AI bots`);
+    })());
+  }
+  if (sensorIds.includes('tls')) {
+    tasks.push((async () => {
+      log.info(`  tls …`);
+      const data = await sensors.collectTls({ host: site.host });
+      await writeSnapshot({ siteId: site.id, dimension: 'tls', data, date });
+      if (data.error) log.err(`  tls → ${data.error}`);
+      else log.ok(`  tls → ${data.protocol} · expires in ${data.daysUntilExpiry}d (${data.verdict})`);
+    })());
+  }
+  if (sensorIds.includes('dns')) {
+    tasks.push((async () => {
+      log.info(`  dns …`);
+      const data = await sensors.collectDns({ host: site.host });
+      await writeSnapshot({ siteId: site.id, dimension: 'dns', data, date });
+      log.ok(`  dns → A:${data.A?.records?.length ?? 0} CNAME:${data.CNAME?.records?.length ?? 0} MX:${data.MX?.records?.length ?? 0} (${data.verdict})`);
+    })());
+  }
+  if (sensorIds.includes('og-quality')) {
+    tasks.push((async () => {
+      log.info(`  og …`);
+      const data = await sensors.collectOgQuality({ host: site.host, routes: site.criticalRoutes });
+      await writeSnapshot({ siteId: site.id, dimension: 'og', data, date });
+      const issues = data.routes?.filter(r => r.issues?.length > 0).length ?? 0;
+      log.ok(`  og → ${data.distinctImages ?? 0} distinct images · ${issues} routes with issues`);
+    })());
+  }
+  if (sensorIds.includes('internal-links')) {
+    tasks.push((async () => {
+      log.info(`  links …`);
+      const data = await sensors.collectInternalLinks({ host: site.host, routes: site.criticalRoutes });
+      await writeSnapshot({ siteId: site.id, dimension: 'links', data, date });
+      log.ok(`  links → ${data.orphans?.length ?? 0} orphans · ${data.hubs?.length ?? 0} hubs`);
+    })());
+  }
 
   // Run sensors in parallel — they're independent
   await Promise.allSettled(tasks);
@@ -288,36 +342,74 @@ async function cmdAudit() {
   const site = await getSite(String(flags.site));
   if (!site) { log.err(`Site not found: ${flags.site}`); process.exit(1); }
 
-  const { JUDGES, loadJudgePrompt } = await import('../../judges/index.mjs');
+  const { JUDGES } = await import('../../judges/index.mjs');
   const judgeIds = flags.judge ? [String(flags.judge)] : JUDGES.map(j => j.id);
+  const autonomous = Boolean(flags.autonomous);
+  const model = flags.model ? String(flags.model) : undefined;
 
-  log.header(`Audit ${site.name} · ${judgeIds.length} judges`);
+  log.header(`Audit ${site.name} · ${judgeIds.length} judges${autonomous ? ' (autonomous)' : ''}`);
 
+  if (!autonomous) {
+    // Manual mode — load prompt + inputs, hand back to current Claude session
+    const { loadJudgePrompt } = await import('../../judges/index.mjs');
+    for (const id of judgeIds) {
+      const judge = JUDGES.find(j => j.id === id);
+      if (!judge) { log.warn(`Unknown judge: ${id}`); continue; }
+      const prompt = await loadJudgePrompt(id);
+      log.step(`${id} (${judge.needs.join(' + ')})`);
+      log.dim(`  prompt loaded (${prompt.length} chars)`);
+      const inputs = { site };
+      for (const dim of judge.needs) {
+        const snap = await readLatestSnapshot({ siteId: site.id, dimension: dim });
+        if (!snap) {
+          log.warn(`  missing snapshot: ${dim} — run \`sentinel scan --site ${site.id}\` first`);
+          continue;
+        }
+        inputs[dim] = snap.data;
+      }
+      log.dim(`  inputs gathered: ${Object.keys(inputs).filter(k => k !== 'site').join(', ')}`);
+      log.dim(`  → run autonomously: sentinel audit --site ${site.id} --judge ${id} --autonomous`);
+    }
+    return;
+  }
+
+  // Autonomous mode — call Claude API directly
+  const { runJudge } = await import('../../judges/runner.mjs');
+  let totalCost = 0;
+  const startMs = Date.now();
   for (const id of judgeIds) {
-    const judge = JUDGES.find(j => j.id === id);
-    if (!judge) { log.warn(`Unknown judge: ${id}`); continue; }
-    const prompt = await loadJudgePrompt(id);
-    log.step(`${id} (${judge.needs.join(' + ')})`);
-    log.dim(`  prompt loaded (${prompt.length} chars)`);
-
-    // Gather inputs
-    const inputs = { site };
-    for (const dim of judge.needs) {
-      const snap = await readLatestSnapshot({ siteId: site.id, dimension: dim });
-      if (!snap) {
-        log.warn(`  missing snapshot: ${dim} — run \`sentinel scan --site ${site.id}\` first`);
+    log.step(`${id}`);
+    try {
+      const result = await runJudge({ site, judgeId: id, model });
+      if (result.skipped) {
+        log.warn(`  skipped: ${result.reason}`);
         continue;
       }
-      inputs[dim] = snap.data;
+      if (result.error) {
+        log.err(`  ${result.error}`);
+        if (result.raw) log.dim(`  raw: ${result.raw.slice(0, 200)}`);
+        continue;
+      }
+      const v = result.verdict;
+      const verdictColor = v.verdict === 'green' ? colors.green :
+                           v.verdict === 'yellow' ? colors.yellow :
+                           v.verdict === 'red' ? colors.red : colors.gray;
+      const findingsCount = (v.findings?.length ?? 0) + (v.regressions?.length ?? 0) + (v.stale?.length ?? 0);
+      log.ok(
+        `  ${verdictColor(v.verdict?.toUpperCase() ?? 'UNKNOWN')} · ${findingsCount} findings · ` +
+        `$${result.cost.totalUsd.toFixed(4)} · ${result.elapsedMs}ms`
+      );
+      if (v.headline) log.dim(`  ${v.headline}`);
+      if (v.actions && v.actions.length > 0) {
+        for (const a of v.actions.slice(0, 3)) log.dim(`    → ${a}`);
+      }
+      totalCost += result.cost.totalUsd;
+    } catch (err) {
+      log.err(`  ${err.message}`);
     }
-
-    // For v0.1 — emit a stub finding referencing the inputs.
-    // The actual Claude-call path is documented in docs/SIS-INTEGRATION.md and
-    // wires through the MCP server / Claude Code's Task tool when a judge is dispatched
-    // from inside a Claude session. Standalone agentic loop is in the roadmap.
-    log.dim(`  inputs gathered: ${Object.keys(inputs).filter(k => k !== 'site').join(', ')}`);
-    log.dim(`  → dispatch this judge from Claude Code via /sentinel audit ${site.id} ${id}`);
   }
+  const elapsed = ((Date.now() - startMs) / 1000).toFixed(1);
+  log.header(`Total: $${totalCost.toFixed(4)} · ${elapsed}s · ${judgeIds.length} judges`);
 }
 
 async function cmdBrief() {

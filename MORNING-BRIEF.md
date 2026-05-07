@@ -1,6 +1,31 @@
-# Sentinel — Morning Brief
+# Sentinel — Morning Brief (v0.2)
 
-> Welcome. I built this overnight. Here's what's here, what it does, and how to use it.
+> Welcome. I built this overnight + worked through the day. Here's what's here, what it does, and how to use it.
+
+## What changed in v0.2
+
+Phase A through F shipped on top of v0.1:
+
+- **Autonomous judge runner** — `sentinel audit --site X --autonomous` actually calls Claude (Sonnet 4.6 default) with prompt caching + cost telemetry. Before this, judges existed only as Markdown prompts.
+- **6 new sensors** — sitemap, robots (with 16 AI-bot directive tracking), TLS, DNS (with HTTP-fallback when resolver fails), og-quality (duplicate-image detection), internal-links (orphan + hub graph)
+- **Regression detection** — daily brief now compares today vs 7-day baseline median. Surfaces metric regressions, newly-broken routes, and wins separately from absolute findings.
+- **Sparkline trends** — 7-day mini-charts in the brief per-site (LCP, INP, performance score)
+- **33 tests, all passing** — Node `node:test` runner, no deps. `npm test` runs in <2s.
+- **OSS launch polish** — MANIFESTO, CONTRIBUTING, CODE_OF_CONDUCT, ISSUE_TEMPLATE, VISUAL-IDENTITY, .editorconfig, .npmignore, polished README.
+- **Cost telemetry** — every judge run records token cost to `data/costs/<date>.jsonl`, shown in brief.
+
+### Before / after
+
+| | v0.1 | v0.2 |
+|---|---|---|
+| Sensors | 6 | 12 |
+| Judges | 8 prompts | 8 prompts + autonomous runner |
+| Tests | 0 | 33 |
+| Brief sections | 6 | 11 (added trends, regressions, sitemap, robots, OG, links) |
+| Cost transparency | none | per-judge USD + cache-hit rate |
+| OSS-ready | partial | ship-ready |
+
+
 
 ## Where it lives
 
@@ -252,5 +277,6 @@ I built this assuming you'd want it to outlive any single session — every file
 
 If you want this OSS'd as a real product (the "could become own GitHub repo and product" thing you asked about), the answer is yes — and Step 5 above is the lightest path. Don't do it before the cron has been running for 14 days though. Real screenshots of real findings on real portfolios beats any "10x agents 100x productivity" launch copy.
 
-— built overnight 2026-05-06 → 2026-05-07
-   Sentinel v0.1 · commit `b1ac226`
+— built overnight 2026-05-06 → 2026-05-07 (v0.1: scaffold + first scan)
+— hardened through the day 2026-05-07 (v0.2: autonomous runner + 6 new sensors + regression detection + tests + OSS polish)
+   Sentinel v0.2 · ready to `gh repo create frankxai/sentinel --public`

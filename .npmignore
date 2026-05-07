@@ -1,0 +1,14 @@
+# Don't ship test files or dev artefacts
+**/*.test.mjs
+scripts/test.mjs
+.github/
+.git/
+data/snapshots/
+data/findings/
+data/briefs/
+data/costs/
+data/baselines/
+.env
+.env.local
+docs/MORNING-BRIEF.md
+.editorconfig

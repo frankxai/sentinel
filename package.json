@@ -31,7 +31,9 @@
     "brief": "node packages/cli/bin/sentinel.mjs brief",
     "audit": "node packages/cli/bin/sentinel.mjs audit",
     "mcp": "node packages/mcp/sentinel-mcp.mjs",
-    "test": "node --test packages/**/*.test.mjs"
+    "test": "node scripts/test.mjs",
+    "test:watch": "node --test --watch packages",
+    "lint": "node -e \"console.log('Sentinel uses no linter by design — JS is small + readable + tested')\""
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0"
