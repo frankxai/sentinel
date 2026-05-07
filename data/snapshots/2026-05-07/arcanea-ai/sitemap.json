@@ -1,0 +1,95 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.120Z",
+  "host": "www.arcanea.ai",
+  "sitemapsFound": [
+    "/sitemap.xml"
+  ],
+  "foundPath": "/sitemap.xml",
+  "isIndex": false,
+  "urlCount": 169,
+  "coverage": [
+    {
+      "route": "/",
+      "inSitemap": true
+    },
+    {
+      "route": "/about",
+      "inSitemap": true
+    },
+    {
+      "route": "/academy",
+      "inSitemap": true
+    },
+    {
+      "route": "/agents",
+      "inSitemap": true
+    },
+    {
+      "route": "/apps",
+      "inSitemap": false
+    },
+    {
+      "route": "/blog",
+      "inSitemap": true
+    },
+    {
+      "route": "/community-hub",
+      "inSitemap": false
+    },
+    {
+      "route": "/create",
+      "inSitemap": false
+    },
+    {
+      "route": "/forge",
+      "inSitemap": true
+    },
+    {
+      "route": "/library",
+      "inSitemap": true
+    },
+    {
+      "route": "/lore",
+      "inSitemap": true
+    }
+  ],
+  "missingFromSitemap": [
+    "/apps",
+    "/community-hub",
+    "/create"
+  ],
+  "sample": [
+    "https://arcanea.ai",
+    "https://arcanea.ai/chat",
+    "https://arcanea.ai/worlds",
+    "https://arcanea.ai/worlds/create",
+    "https://arcanea.ai/imagine",
+    "https://arcanea.ai/voice",
+    "https://arcanea.ai/quiz",
+    "https://arcanea.ai/showcase",
+    "https://arcanea.ai/luminors",
+    "https://arcanea.ai/companions"
+  ],
+  "lastmodSample": [
+    {
+      "url": "https://arcanea.ai",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/chat",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/worlds",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/worlds/create",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/imagine",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    }
+  ]
+}

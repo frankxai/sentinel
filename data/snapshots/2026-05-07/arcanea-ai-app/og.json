@@ -1,0 +1,23 @@
+{
+  "fetchedAt": "2026-05-07T19:44:43.277Z",
+  "host": "arcanea-ai-appx.vercel.app",
+  "routes": [
+    {
+      "route": "/",
+      "ogImage": "https://arcanea.ai/opengraph-image?f418b139b3751c53",
+      "ogTitle": "Arcanea — Creative Intelligence Platform",
+      "ogDescription": "Creative AI partners, a philosophy library, and creation studio in one platform.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": 104583
+      },
+      "issues": []
+    }
+  ],
+  "distinctImages": 1,
+  "duplicateGroups": []
+}

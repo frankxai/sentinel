@@ -23,7 +23,7 @@ async function fetchRoute(url, { redirect = 'follow' } = {}) {
   const res = await fetch(url, {
     redirect,
     headers: {
-      'User-Agent': 'SentinelBot/0.1 (+https://github.com/frankxai/sentinel)',
+      'User-Agent': 'Mozilla/5.0 (compatible; SentinelBot/0.2; +https://github.com/frankxai/sentinel)',
       Accept: 'text/html,application/xhtml+xml',
     },
   });

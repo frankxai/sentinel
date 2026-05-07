@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-05-07T07:25:27.830Z",
-  "host": "frankx.ai",
+  "fetchedAt": "2026-05-07T19:44:01.623Z",
+  "host": "www.frankx.ai",
   "routes": [
     {
       "route": "/",
       "status": 200,
-      "outboundCount": 53,
+      "outboundCount": 57,
       "outbound": [
         "/",
         "/blog",
@@ -55,6 +55,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/privacy",
@@ -64,13 +68,58 @@
     },
     {
       "route": "/os",
-      "status": 404,
-      "outbound": []
+      "status": 200,
+      "outboundCount": 43,
+      "outbound": [
+        "/",
+        "/blog",
+        "/start",
+        "/os",
+        "/ecosystem",
+        "/os/watch",
+        "/os/workshops",
+        "/os/aco",
+        "/os/acos",
+        "/os/coe-hub",
+        "/os/library-os",
+        "/os/build-first-funnel",
+        "/os/iis",
+        "/ai-architect/ai-coe-hub",
+        "/about",
+        "/contact",
+        "/music-lab",
+        "/prompt-library",
+        "/products/vibe-os",
+        "/templates",
+        "/resources",
+        "/students",
+        "/courses",
+        "/guides",
+        "/library",
+        "/chronicle",
+        "/research",
+        "/workshops",
+        "/study",
+        "/ai-architecture",
+        "/ai-architecture/blueprints",
+        "/ai-architecture/prototypes",
+        "/ai-architecture/templates",
+        "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
+        "/roadmap",
+        "/products",
+        "/privacy",
+        "/terms",
+        "/legal"
+      ]
     },
     {
       "route": "/library",
       "status": 200,
-      "outboundCount": 52,
+      "outboundCount": 56,
       "outbound": [
         "/",
         "/blog",
@@ -118,6 +167,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/products",
@@ -129,7 +182,7 @@
     {
       "route": "/workshops",
       "status": 200,
-      "outboundCount": 32,
+      "outboundCount": 36,
       "outbound": [
         "/",
         "/blog",
@@ -157,6 +210,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/products",
@@ -168,7 +225,7 @@
     {
       "route": "/research",
       "status": 200,
-      "outboundCount": 61,
+      "outboundCount": 65,
       "outbound": [
         "/",
         "/blog",
@@ -225,6 +282,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/products",
@@ -236,7 +297,7 @@
     {
       "route": "/papa",
       "status": 200,
-      "outboundCount": 36,
+      "outboundCount": 40,
       "outbound": [
         "/",
         "/blog",
@@ -268,6 +329,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/products",
@@ -279,7 +344,7 @@
     {
       "route": "/design",
       "status": 200,
-      "outboundCount": 27,
+      "outboundCount": 31,
       "outbound": [
         "/",
         "/blog",
@@ -302,6 +367,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/products",
@@ -313,7 +382,7 @@
     {
       "route": "/network",
       "status": 200,
-      "outboundCount": 28,
+      "outboundCount": 32,
       "outbound": [
         "/",
         "/blog",
@@ -336,6 +405,10 @@
         "/ai-architecture/prototypes",
         "/ai-architecture/templates",
         "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
         "/about",
         "/roadmap",
         "/products",
@@ -346,76 +419,226 @@
       ]
     },
     {
-      "route": "/start-here",
-      "status": 404,
-      "outbound": []
+      "route": "/blog",
+      "status": 200,
+      "outboundCount": 99,
+      "outbound": [
+        "/",
+        "/blog",
+        "/start",
+        "/music-lab",
+        "/prompt-library",
+        "/products/vibe-os",
+        "/templates",
+        "/resources",
+        "/students",
+        "/courses",
+        "/guides",
+        "/library",
+        "/chronicle",
+        "/research",
+        "/workshops",
+        "/study",
+        "/ai-architecture",
+        "/ai-architecture/blueprints",
+        "/ai-architecture/prototypes",
+        "/ai-architecture/templates",
+        "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
+        "/about",
+        "/roadmap",
+        "/products",
+        "/privacy",
+        "/terms",
+        "/legal",
+        "/blog/no-bad-parts-sovereign-ai",
+        "/youtube",
+        "/opus-pro",
+        "/blog/cursor-vs-claude-code-vs-windsurf-2026",
+        "/blog/suno-ai-music-creation-workshop",
+        "/blog/acos-v11-visual-intelligence-site-integrity",
+        "/blog/ai-video-generation-2026-sora-runway-kling-veo",
+        "/blog/deepseek-r1-open-weight-reasoning-analysis",
+        "/blog/frontier-model-landscape-2026-claude-gpt-gemini-deepseek",
+        "/blog/oracle-genai-agents-vs-langgraph-crewai-2026",
+        "/blog/production-agent-patterns-aws-bedrock",
+        "/blog/claude-code-skills-2026-the-10-you-need",
+        "/blog/prompt-engineering-2026-what-still-works",
+        "/blog/openclaw-explained-ai-agent-everyone-talking-about",
+        "/blog/n8n-automation-ai-creators-9-workflows",
+        "/blog/visual-intelligence-system-ai-image-management",
+        "/blog/ai-agent-memory-persistent-systems",
+        "/blog/ai-architecture-patterns-solo-builders",
+        "/blog/rag-for-creators-search-your-own-content-with-ai",
+        "/blog/ollama-local-ai-models-privacy-guide",
+        "/blog/voice-ai-agents-2026-elevenlabs-hume-audio",
+        "/blog/ai-health-fitness-athletes-creators-2026",
+        "/blog/ai-workshops-for-students-what-worked",
+        "/blog/arcanea-building-worlds-ai-agents",
+        "/blog/sis-trajectory-learning-how-ai-agents-improve",
+        "/blog/vercel-claude-code-nextjs-deploy-one-session",
+        "/blog/best-ai-tools-for-creators-2026",
+        "/blog/gencreator-3-tier-shipping-system",
+        "/blog/gencreator-7-dimensions-complete-guide",
+        "/blog/how-to-build-your-soul-md",
+        "/blog/ship-daily-compound-creator",
+        "/blog/aeo-knowledge-graph-2026",
+        "/blog/props-to-the-builders-of-this-era",
+        "/blog/vibe-os-platform-introduction",
+        "/blog/ai-agents-transform-due-diligence",
+        "/blog/building-deal-flow-pipelines-ai",
+        "/blog/acos-enterprise-deployment-guide",
+        "/blog/acos-hooks-system-quality-gates",
+        "/blog/acos-philosophy-technology-amplifies",
+        "/blog/acos-use-cases-creator-types",
+        "/blog/building-custom-skills-acos",
+        "/blog/observability-stack-multi-agent-systems-2026",
+        "/blog/seo-aeo-optimization-acos",
+        "/blog/brand-evolution-from-consciousness-to-systems",
+        "/blog/claude-code-2-1-mcp-revolution",
+        "/blog/enterprise-agent-roadmap",
+        "/blog/agentic-workflows-save-hours",
+        "/blog/ai-coe-launch",
+        "/blog/eu-inc-28th-regime-european-startups",
+        "/blog/production-llm-agents-oci-part-1-architecture",
+        "/blog/production-llm-agents-oci-part-2-agent-patterns",
+        "/blog/production-llm-agents-oci-part-3-operating-model",
+        "/blog/suno-music-production-workflow",
+        "/blog/30-minute-creator-os-quick-start",
+        "/blog/reader-first-golden-age",
+        "/blog/agentic-creator-os",
+        "/blog/frankx-business-plan-canvas",
+        "/blog/frankx-vision-mission-values",
+        "/blog/golden-age-field-guide",
+        "/blog/what-is-agentic-ai",
+        "/blog/conscious-ai-integration-operating-system",
+        "/blog/vibe-os-creative-soul",
+        "/blog/conscious-ai-framework",
+        "/blog/golden-age-of-intelligence",
+        "/blog/ai-guide-for-families-and-professionals",
+        "/blog/conscious-ai-for-entrepreneurs",
+        "/blog/music-as-consciousness-technology",
+        "/newsletter"
+      ]
     },
     {
-      "route": "/build",
-      "status": 404,
-      "outbound": []
+      "route": "/about",
+      "status": 200,
+      "outboundCount": 33,
+      "outbound": [
+        "/",
+        "/blog",
+        "/start",
+        "/music-lab",
+        "/prompt-library",
+        "/products/vibe-os",
+        "/templates",
+        "/resources",
+        "/students",
+        "/courses",
+        "/guides",
+        "/library",
+        "/chronicle",
+        "/research",
+        "/workshops",
+        "/study",
+        "/ai-architecture",
+        "/ai-architecture/blueprints",
+        "/ai-architecture/prototypes",
+        "/ai-architecture/templates",
+        "/ai-architecture/tools",
+        "/build",
+        "/founders-circle",
+        "/coaching",
+        "/work-with-me",
+        "/about",
+        "/roadmap",
+        "/products",
+        "/privacy",
+        "/terms",
+        "/legal",
+        "/frankx",
+        "/lab"
+      ]
     }
   ],
   "graph": [
     {
       "route": "/",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
     {
       "route": "/os",
-      "inboundCount": 0,
-      "inboundFrom": [],
-      "orphan": true
+      "inboundCount": 1,
+      "inboundFrom": [
+        "/os"
+      ],
+      "orphan": false
     },
     {
       "route": "/library",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
     {
       "route": "/workshops",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
     {
       "route": "/research",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
@@ -440,79 +663,127 @@
       "orphan": true
     },
     {
-      "route": "/start-here",
-      "inboundCount": 0,
-      "inboundFrom": [],
-      "orphan": true
-    },
-    {
-      "route": "/build",
-      "inboundCount": 0,
-      "inboundFrom": [],
-      "orphan": true
-    }
-  ],
-  "orphans": [
-    "/os",
-    "/design",
-    "/network",
-    "/start-here",
-    "/build"
-  ],
-  "hubs": [
-    {
-      "route": "/",
-      "inboundCount": 7,
+      "route": "/blog",
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/about",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/os",
+        "/library",
+        "/workshops",
+        "/research",
+        "/papa",
+        "/design",
+        "/network",
+        "/blog",
+        "/about"
+      ],
+      "orphan": false
+    }
+  ],
+  "orphans": [
+    "/design",
+    "/network"
+  ],
+  "hubs": [
+    {
+      "route": "/",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/os",
+        "/library",
+        "/workshops",
+        "/research",
+        "/papa",
+        "/design",
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
     {
       "route": "/library",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
     {
       "route": "/workshops",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     },
     {
       "route": "/research",
-      "inboundCount": 7,
+      "inboundCount": 10,
       "inboundFrom": [
         "/",
+        "/os",
         "/library",
         "/workshops",
         "/research",
         "/papa",
         "/design",
-        "/network"
+        "/network",
+        "/blog",
+        "/about"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/blog",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/os",
+        "/library",
+        "/workshops",
+        "/research",
+        "/papa",
+        "/design",
+        "/network",
+        "/blog",
+        "/about"
       ],
       "orphan": false
     }

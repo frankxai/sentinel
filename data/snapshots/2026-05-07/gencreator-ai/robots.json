@@ -1,0 +1,148 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.198Z",
+  "host": "www.gencreator.ai",
+  "url": "https://www.gencreator.ai/robots.txt",
+  "length": 389,
+  "groupCount": 8,
+  "sitemapDeclarations": [
+    "https://gencreator.ai/sitemap.xml"
+  ],
+  "aiBots": {
+    "GPTBot": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "ChatGPT-User": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "OAI-SearchBot": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "ClaudeBot": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "Claude-Web": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "anthropic-ai": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "PerplexityBot": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "Perplexity-User": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "Google-Extended": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "CCBot": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "cohere-ai": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "Applebot-Extended": {
+      "state": "allowed",
+      "allows": [
+        "/"
+      ],
+      "via": "exact"
+    },
+    "Bytespider": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "Diffbot": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "FacebookBot": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    },
+    "meta-externalagent": {
+      "state": "partial",
+      "disallows": [
+        "/dashboard",
+        "/sign-in",
+        "/api/"
+      ],
+      "via": "wildcard"
+    }
+  },
+  "summary": {
+    "blocked": 0,
+    "partial": 9,
+    "allowed": 7,
+    "noRule": 0
+  }
+}

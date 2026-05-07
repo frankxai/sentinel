@@ -1,0 +1,199 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.118Z",
+  "host": "www.arcanea.ai",
+  "routes": [
+    {
+      "route": "/",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/about",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "AboutPage",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/academy",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "EducationalOrganization",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/agents",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": false,
+          "type": "ItemList",
+          "known": true,
+          "missing": [
+            "itemListElement"
+          ]
+        }
+      ],
+      "allValid": false
+    },
+    {
+      "route": "/apps",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/blog",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/community-hub",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/create",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/forge",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebPage",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/library",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "CollectionPage",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/lore",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebPage",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "fetchedAt": "2026-05-07T19:44:43.276Z",
+  "host": "arcanea-ai-appx.vercel.app",
+  "protocol": "TLSv1.3",
+  "issuer": "WR1",
+  "subject": "*.vercel.app",
+  "sans": [
+    "*.vercel.app",
+    "DNS:vercel.app"
+  ],
+  "validFrom": "2026-04-28T02:04:43.000Z",
+  "validTo": "2026-07-27T02:04:42.000Z",
+  "daysUntilExpiry": 80,
+  "verdict": "green"
+}

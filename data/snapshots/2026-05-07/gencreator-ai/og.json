@@ -1,0 +1,211 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.200Z",
+  "host": "www.gencreator.ai",
+  "routes": [
+    {
+      "route": "/",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": []
+    },
+    {
+      "route": "/about",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/ask",
+      "ogImage": "https://gencreator.ai/og?title=Ask+GenCreator&amp;eyebrow=Ask",
+      "ogTitle": "Ask GenCreator — AI-powered answers about the OS",
+      "ogDescription": "Answers grounded in the 12 Principles, 6 persona stacks, and the full product catalog.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/book",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/community",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/factory",
+      "ogImage": null,
+      "ogTitle": "GenCreator Factory — build your stack",
+      "ogDescription": "A personalised AI stack from four questions. Every recommendation cites the lab report behind it.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/os",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/principles",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/research",
+      "ogImage": null,
+      "ogTitle": "Research — GenCreator",
+      "ogDescription": "Weekly applied research on the personal AI stack. Hypothesis, method, results.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/licenses",
+      "ogImage": "https://gencreator.ai/og",
+      "ogTitle": "GenCreator — The Operating System for AI-Native Creators",
+      "ogDescription": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    }
+  ],
+  "distinctImages": 2,
+  "duplicateGroups": [
+    {
+      "image": "https://gencreator.ai/og",
+      "routes": [
+        "/",
+        "/about"
+      ]
+    },
+    {
+      "image": "https://gencreator.ai/og",
+      "routes": [
+        "/",
+        "/book"
+      ]
+    },
+    {
+      "image": "https://gencreator.ai/og",
+      "routes": [
+        "/",
+        "/community"
+      ]
+    },
+    {
+      "image": "https://gencreator.ai/og",
+      "routes": [
+        "/",
+        "/os"
+      ]
+    },
+    {
+      "image": "https://gencreator.ai/og",
+      "routes": [
+        "/",
+        "/principles"
+      ]
+    },
+    {
+      "image": "https://gencreator.ai/og",
+      "routes": [
+        "/",
+        "/licenses"
+      ]
+    }
+  ]
+}

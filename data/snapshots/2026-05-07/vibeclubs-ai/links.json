@@ -1,0 +1,260 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.775Z",
+  "host": "vibeclubs.ai",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "outboundCount": 14,
+      "outbound": [
+        "/",
+        "/explore",
+        "/extension",
+        "/developers",
+        "/playbook",
+        "/start",
+        "/start?template=claude-code",
+        "/start?template=morning-writers",
+        "/start?template=suno-producers",
+        "/start?template=design-sprint",
+        "/start?template=founder-deepwork",
+        "/start?template=study-group",
+        "/privacy",
+        "/terms"
+      ]
+    },
+    {
+      "route": "/explore",
+      "status": 200,
+      "outboundCount": 13,
+      "outbound": [
+        "/",
+        "/explore",
+        "/extension",
+        "/developers",
+        "/playbook",
+        "/start",
+        "/club/lofi-coders-amsterdam",
+        "/club/morning-writers-global",
+        "/club/suno-producers-global",
+        "/club/founder-deepwork-tuesdays",
+        "/club/vibe-coding-sprint-thursdays",
+        "/privacy",
+        "/terms"
+      ]
+    },
+    {
+      "route": "/playbook",
+      "status": 200,
+      "outboundCount": 13,
+      "outbound": [
+        "/",
+        "/explore",
+        "/extension",
+        "/developers",
+        "/playbook",
+        "/start",
+        "/playbook/what-is-a-vibeclub",
+        "/playbook/how-to-host",
+        "/playbook/the-mixer",
+        "/playbook/the-recap",
+        "/playbook/build-your-gencreator-stack",
+        "/privacy",
+        "/terms"
+      ]
+    },
+    {
+      "route": "/start",
+      "status": 200,
+      "outboundCount": 8,
+      "outbound": [
+        "/",
+        "/explore",
+        "/extension",
+        "/developers",
+        "/playbook",
+        "/start",
+        "/privacy",
+        "/terms"
+      ]
+    },
+    {
+      "route": "/extension",
+      "status": 200,
+      "outboundCount": 8,
+      "outbound": [
+        "/",
+        "/explore",
+        "/extension",
+        "/developers",
+        "/playbook",
+        "/start",
+        "/privacy",
+        "/terms"
+      ]
+    },
+    {
+      "route": "/developers",
+      "status": 200,
+      "outboundCount": 8,
+      "outbound": [
+        "/",
+        "/explore",
+        "/extension",
+        "/developers",
+        "/playbook",
+        "/start",
+        "/privacy",
+        "/terms"
+      ]
+    }
+  ],
+  "graph": [
+    {
+      "route": "/",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/explore",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/playbook",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/start",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/extension",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/developers",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    }
+  ],
+  "orphans": [],
+  "hubs": [
+    {
+      "route": "/",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/explore",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/playbook",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/start",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/extension",
+      "inboundCount": 6,
+      "inboundFrom": [
+        "/",
+        "/explore",
+        "/playbook",
+        "/start",
+        "/extension",
+        "/developers"
+      ],
+      "orphan": false
+    }
+  ]
+}

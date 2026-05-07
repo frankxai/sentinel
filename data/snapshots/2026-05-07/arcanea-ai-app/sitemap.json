@@ -1,0 +1,51 @@
+{
+  "fetchedAt": "2026-05-07T19:44:43.274Z",
+  "host": "arcanea-ai-appx.vercel.app",
+  "sitemapsFound": [
+    "/sitemap.xml"
+  ],
+  "foundPath": "/sitemap.xml",
+  "isIndex": false,
+  "urlCount": 169,
+  "coverage": [
+    {
+      "route": "/",
+      "inSitemap": true
+    }
+  ],
+  "missingFromSitemap": [],
+  "sample": [
+    "https://arcanea.ai",
+    "https://arcanea.ai/chat",
+    "https://arcanea.ai/worlds",
+    "https://arcanea.ai/worlds/create",
+    "https://arcanea.ai/imagine",
+    "https://arcanea.ai/voice",
+    "https://arcanea.ai/quiz",
+    "https://arcanea.ai/showcase",
+    "https://arcanea.ai/luminors",
+    "https://arcanea.ai/companions"
+  ],
+  "lastmodSample": [
+    {
+      "url": "https://arcanea.ai",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/chat",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/worlds",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/worlds/create",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    },
+    {
+      "url": "https://arcanea.ai/imagine",
+      "lastmod": "2026-05-03T10:57:11.724Z"
+    }
+  ]
+}

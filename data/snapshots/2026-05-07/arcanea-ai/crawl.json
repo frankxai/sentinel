@@ -1,0 +1,278 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.114Z",
+  "host": "www.arcanea.ai",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/",
+      "redirected": false,
+      "ttfbMs": 730,
+      "contentLength": 98896,
+      "title": "Arcanea™ — Creative Intelligence Platform",
+      "description": "A creative multiverse: chat with AI, build fantasy worlds, share what you make, and turn imagination into products. 190K+ words of creative philosophy. Free to start.",
+      "canonical": "https://arcanea.ai",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "WebSite",
+        "Organization"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Arcanea — Creative Intelligence Platform",
+        "description": "Creative AI partners, a philosophy library, and creation studio in one platform.",
+        "image": "https://arcanea.ai/opengraph-image?f418b139b3751c53",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/about",
+      "redirected": false,
+      "ttfbMs": 363,
+      "contentLength": 166491,
+      "title": "About | Arcanea",
+      "description": "Arcanea is a creative multiverse — chat with AI, build fantasy worlds, share what you make, and turn imagination into products. Six layers, one ecosystem.",
+      "canonical": "https://arcanea.ai",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "AboutPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "About Arcanea — The Creative Multiverse",
+        "description": "Chat with AI. Build fantasy worlds. Share what you make. Turn imagination into products. Six layers, one creative multiverse.",
+        "image": "https://arcanea.ai/guardians/v3/shinkami-hero-v3.webp",
+        "type": null
+      }
+    },
+    {
+      "route": "/academy",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/academy",
+      "redirected": false,
+      "ttfbMs": 274,
+      "contentLength": 136584,
+      "title": "Academy — Master the Ten Gates — Arcanea | Arcanea",
+      "description": "Master the art of world-building through the Ten Gates. Structured courses, exercises, and creative progression from Apprentice to Luminor.",
+      "canonical": "https://arcanea.ai/academy",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "EducationalOrganization"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Academy — Master the Ten Gates — Arcanea",
+        "description": "Master the art of world-building through the Ten Gates. Structured courses, exercises, and creative progression from Apprentice to Luminor.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/agents",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/agents",
+      "redirected": false,
+      "ttfbMs": 247,
+      "contentLength": 154649,
+      "title": "Agents — AI That Creates For You | Arcanea",
+      "description": "Browse and run autonomous AI agents that write stories, build worlds, compose music, design characters, and more. Powered by the Arcanea Intelligence System.",
+      "canonical": "https://arcanea.ai/agents",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "ItemList"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Arcanea Agents — AI That Creates For You",
+        "description": "Autonomous AI agents for creators. Write, build, compose, design — powered by the Ten Gates.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/apps",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/apps",
+      "redirected": false,
+      "ttfbMs": 355,
+      "contentLength": 153682,
+      "title": "Apps — Install once. Create forever. — Arcanea | Arcanea",
+      "description": "One-click connectors to the tools you already use. AI models, game engines, social channels, storage — your creative stack, wired together.",
+      "canonical": "https://arcanea.ai/apps",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "WebApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Apps — Install once. Create forever. — Arcanea",
+        "description": "One-click connectors to the tools you already use. AI models, game engines, social channels, storage — your creative stack, wired together.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/blog",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/blog",
+      "redirected": false,
+      "ttfbMs": 100,
+      "contentLength": 167495,
+      "title": "Blog — Arcanea Intelligence | Arcanea",
+      "description": "Insights on AI-native creation, world-building frameworks, and the future of creative intelligence.",
+      "canonical": "https://arcanea.ai/blog",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "WebApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Blog — Arcanea Intelligence",
+        "description": "Insights on AI-native creation, world-building frameworks, and the future of creative intelligence.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/community-hub",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/community-hub",
+      "redirected": false,
+      "ttfbMs": 341,
+      "contentLength": 186971,
+      "title": "Community Hub — Where Arcanean creators gather — Arcanea | Arcanea",
+      "description": "Join the Discord, explore Reddit, subscribe via Whop. Creator showcases, leaderboards, events, and the full Arcanea community layer.",
+      "canonical": "https://arcanea.ai/community-hub",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "WebApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Community Hub — Where Arcanean creators gather — Arcanea",
+        "description": "Join the Discord, explore Reddit, subscribe via Whop. Creator showcases, leaderboards, events, and the full Arcanea community layer.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/create",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/create",
+      "redirected": false,
+      "ttfbMs": 313,
+      "contentLength": 159907,
+      "title": "Create — Start building — Arcanea | Arcanea",
+      "description": "Start from a template or build from scratch. Worlds, characters, stories, agents, music, images — all in one place.",
+      "canonical": "https://arcanea.ai/create",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "WebApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Create — Start building — Arcanea",
+        "description": "Start from a template or build from scratch. Worlds, characters, stories, agents, music, images — all in one place.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/forge",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/forge",
+      "redirected": false,
+      "ttfbMs": 109,
+      "contentLength": 88873,
+      "title": "The Forge — Create Your Identity | Arcanea",
+      "description": "Shape a Luminor to think and create with you, or summon a Companion creature to travel at your side. The Forge is where your creative identity is born.",
+      "canonical": "https://arcanea.ai/forge",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "WebPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "The Forge — Luminors &amp; Companions",
+        "description": "Two creation flows, one place. Forge a Luminor intelligence or summon a bonded Companion. Together they become your creative signature on Arcanea.",
+        "image": "https://arcanea.ai/guardians/v3/draconia-hero-v3.webp",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/library",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/library",
+      "redirected": false,
+      "ttfbMs": 362,
+      "contentLength": 160559,
+      "title": "Library of Arcanea — 190K+ Words of Creative Philosophy | Arcanea",
+      "description": "Browse the Library of Arcanea — 190K+ words of original philosophy, poetry, legend, and practice for creators across 20 collections. Equipment for living.",
+      "canonical": "https://arcanea.ai/library",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "CollectionPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Library of Arcanea",
+        "description": "190K+ words of original philosophy, poetry, legend, and practice for creators across 20 collections. Equipment for living.",
+        "image": "https://arcanea.ai/guardians/v3/maylinn-hero-v3.webp",
+        "type": null
+      }
+    },
+    {
+      "route": "/lore",
+      "status": 200,
+      "finalUrl": "https://www.arcanea.ai/lore",
+      "redirected": false,
+      "ttfbMs": 249,
+      "contentLength": 181287,
+      "title": "Lore of Arcanea | The Living Mythology | Arcanea",
+      "description": "Explore the cosmic origins, Ten Guardians, and sacred wisdom of Arcanea. From Lumina and Nero to the Ten Gates of creation.",
+      "canonical": "https://arcanea.ai/lore",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "WebPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Lore of Arcanea | The Living Mythology",
+        "description": "Explore the cosmic origins and sacred wisdom of Arcanea.",
+        "image": null,
+        "type": null
+      }
+    }
+  ]
+}

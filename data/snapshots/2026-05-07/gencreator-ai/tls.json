@@ -1,0 +1,15 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.199Z",
+  "host": "www.gencreator.ai",
+  "protocol": "TLSv1.3",
+  "issuer": "R13",
+  "subject": "*.gencreator.ai",
+  "sans": [
+    "*.gencreator.ai",
+    "DNS:gencreator.ai"
+  ],
+  "validFrom": "2026-04-15T21:02:01.000Z",
+  "validTo": "2026-07-14T21:02:00.000Z",
+  "daysUntilExpiry": 68,
+  "verdict": "green"
+}

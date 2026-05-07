@@ -1,0 +1,144 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.775Z",
+  "host": "vibeclubs.ai",
+  "routes": [
+    {
+      "route": "/",
+      "ogImage": "https://vibeclubs.ai/api/og",
+      "ogTitle": "Vibeclubs — Host a vibeclub",
+      "ogDescription": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": []
+    },
+    {
+      "route": "/explore",
+      "ogImage": "https://vibeclubs.ai/api/og",
+      "ogTitle": "Vibeclubs — Host a vibeclub",
+      "ogDescription": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/playbook",
+      "ogImage": "https://vibeclubs.ai/api/og",
+      "ogTitle": "Vibeclubs — Host a vibeclub",
+      "ogDescription": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/start",
+      "ogImage": "https://vibeclubs.ai/api/og",
+      "ogTitle": "Vibeclubs — Host a vibeclub",
+      "ogDescription": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/extension",
+      "ogImage": "https://vibeclubs.ai/api/og",
+      "ogTitle": "Vibeclubs — Host a vibeclub",
+      "ogDescription": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    },
+    {
+      "route": "/developers",
+      "ogImage": "https://vibeclubs.ai/api/og",
+      "ogTitle": "Vibeclubs — Host a vibeclub",
+      "ogDescription": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": null
+      },
+      "issues": [
+        "og-image-duplicate"
+      ]
+    }
+  ],
+  "distinctImages": 1,
+  "duplicateGroups": [
+    {
+      "image": "https://vibeclubs.ai/api/og",
+      "routes": [
+        "/",
+        "/explore"
+      ]
+    },
+    {
+      "image": "https://vibeclubs.ai/api/og",
+      "routes": [
+        "/",
+        "/playbook"
+      ]
+    },
+    {
+      "image": "https://vibeclubs.ai/api/og",
+      "routes": [
+        "/",
+        "/start"
+      ]
+    },
+    {
+      "image": "https://vibeclubs.ai/api/og",
+      "routes": [
+        "/",
+        "/extension"
+      ]
+    },
+    {
+      "image": "https://vibeclubs.ai/api/og",
+      "routes": [
+        "/",
+        "/developers"
+      ]
+    }
+  ]
+}

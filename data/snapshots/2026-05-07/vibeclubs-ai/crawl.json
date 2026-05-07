@@ -1,0 +1,142 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.770Z",
+  "host": "vibeclubs.ai",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "finalUrl": "https://vibeclubs.ai/",
+      "redirected": false,
+      "ttfbMs": 349,
+      "contentLength": 94080,
+      "title": "Vibeclubs — Host a vibeclub",
+      "description": "Claude Code + your crew + a soundtrack. Lock in for 90 minutes, ship the thing, recap lands on your profile. Open source. Works on Meet, Discord, Zoom, anywhere.",
+      "canonical": null,
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "SoftwareApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Vibeclubs — Host a vibeclub",
+        "description": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+        "image": "https://vibeclubs.ai/api/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/explore",
+      "status": 200,
+      "finalUrl": "https://vibeclubs.ai/explore",
+      "redirected": false,
+      "ttfbMs": 463,
+      "contentLength": 51310,
+      "title": "Find a vibeclub · Vibeclubs",
+      "description": "Public vibeclubs hosting in the next week. Find a crew that matches your rhythm and stack.",
+      "canonical": null,
+      "hreflang": [],
+      "hasJsonLd": false,
+      "jsonLdScriptCount": 0,
+      "jsonLdTypes": [],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Vibeclubs — Host a vibeclub",
+        "description": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+        "image": "https://vibeclubs.ai/api/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/playbook",
+      "status": 200,
+      "finalUrl": "https://vibeclubs.ai/playbook",
+      "redirected": false,
+      "ttfbMs": 347,
+      "contentLength": 33038,
+      "title": "How it works · Vibeclubs",
+      "description": "Host, show up, ship. Short reads on running your first vibeclub, tuning the mixer, the recap, and turning a GenCreator stack into weekly output.",
+      "canonical": null,
+      "hreflang": [],
+      "hasJsonLd": false,
+      "jsonLdScriptCount": 0,
+      "jsonLdTypes": [],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Vibeclubs — Host a vibeclub",
+        "description": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+        "image": "https://vibeclubs.ai/api/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/start",
+      "status": 200,
+      "finalUrl": "https://vibeclubs.ai/start",
+      "redirected": false,
+      "ttfbMs": 292,
+      "contentLength": 32179,
+      "title": "Host a vibeclub · Vibeclubs",
+      "description": "Pick what you are shipping, the platform, the rhythm. 60 seconds.",
+      "canonical": null,
+      "hreflang": [],
+      "hasJsonLd": false,
+      "jsonLdScriptCount": 0,
+      "jsonLdTypes": [],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Vibeclubs — Host a vibeclub",
+        "description": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+        "image": "https://vibeclubs.ai/api/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/extension",
+      "status": 200,
+      "finalUrl": "https://vibeclubs.ai/extension",
+      "redirected": false,
+      "ttfbMs": 72,
+      "contentLength": 63139,
+      "title": "Install the extension · Vibeclubs",
+      "description": "Overlay the mixer and timer on Meet, Discord, YouTube, or any tab. The Vibeclubs Chrome extension.",
+      "canonical": null,
+      "hreflang": [],
+      "hasJsonLd": false,
+      "jsonLdScriptCount": 0,
+      "jsonLdTypes": [],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Vibeclubs — Host a vibeclub",
+        "description": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+        "image": "https://vibeclubs.ai/api/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/developers",
+      "status": 200,
+      "finalUrl": "https://vibeclubs.ai/developers",
+      "redirected": false,
+      "ttfbMs": 443,
+      "contentLength": 51103,
+      "title": "Developers · Vibeclubs",
+      "description": "Five MIT-licensed npm packages — vibe-mix, pomodoro-sync, ai-witness, session-card, suno-bridge.",
+      "canonical": null,
+      "hreflang": [],
+      "hasJsonLd": false,
+      "jsonLdScriptCount": 0,
+      "jsonLdTypes": [],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Vibeclubs — Host a vibeclub",
+        "description": "Claude Code + your crew + a soundtrack. Lock in, ship, recap lands on your profile. Open source.",
+        "image": "https://vibeclubs.ai/api/og",
+        "type": "website"
+      }
+    }
+  ]
+}

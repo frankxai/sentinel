@@ -1,0 +1,250 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.196Z",
+  "host": "www.gencreator.ai",
+  "routes": [
+    {
+      "route": "/",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebPage",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/about",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "Person",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/ask",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/book",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/community",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebPage",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/factory",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/os",
+      "scriptCount": 3,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "ItemList",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "FAQPage",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/principles",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "Article",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/research",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "Blog",
+          "known": false,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/licenses",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    }
+  ]
+}

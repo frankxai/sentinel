@@ -20,6 +20,7 @@ import { JUDGES, loadJudgePrompt } from './index.mjs';
 import { callClaude, buildCachedSystem, DEFAULT_MODEL } from './anthropic-client.mjs';
 import { readLatestSnapshot, appendFinding, REPO_ROOT, isoDate, isoStamp } from '../core/fs.mjs';
 import { capabilities } from '../core/env.mjs';
+import { writeFinding as writeSisFinding } from '../core/sis.mjs';
 
 const COSTS_DIR = path.join(REPO_ROOT, 'data', 'costs');
 
@@ -163,7 +164,7 @@ export async function runJudge({ site, judgeId, model = DEFAULT_MODEL, persist =
     };
   }
 
-  // 7. Persist finding
+  // 7. Persist finding (local + SIS if available)
   if (persist) {
     await appendFinding({
       siteId: site.id,
@@ -183,6 +184,15 @@ export async function runJudge({ site, judgeId, model = DEFAULT_MODEL, persist =
       elapsedMs: result.elapsedMs,
       cacheHit: (result.usage?.cache_read_input_tokens ?? 0) > 0,
     });
+    // SIS write — graceful no-op when SIS_ROOT not set
+    try {
+      await writeSisFinding({
+        site: site.id,
+        judge: judgeId,
+        verdict,
+        snapshotRef: `data/snapshots/${isoDate()}/${site.id}/`,
+      });
+    } catch { /* SIS optional */ }
   }
 
   return { verdict, cost: result.cost, elapsedMs: result.elapsedMs, model: result.model, raw: result.text };

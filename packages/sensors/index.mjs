@@ -10,6 +10,7 @@ export { collectTls } from './tls.mjs';
 export { collectDns } from './dns.mjs';
 export { collectOgQuality } from './og-quality.mjs';
 export { collectInternalLinks } from './internal-links.mjs';
+export { collectAiCitation } from './ai-citation.mjs';
 
 export const SENSORS = [
   { id: 'psi',         dimension: 'cwv',         label: 'PageSpeed Insights',  fast: false, needsApi: false },
@@ -24,4 +25,5 @@ export const SENSORS = [
   { id: 'dns',         dimension: 'dns',         label: 'DNS records',         fast: true,  needsApi: false },
   { id: 'og-quality',  dimension: 'og',          label: 'Open Graph quality',  fast: true,  needsApi: false },
   { id: 'internal-links', dimension: 'links',    label: 'Internal-link graph', fast: true,  needsApi: false },
+  { id: 'ai-citation', dimension: 'citation',    label: 'AI engine citation', fast: false, needsApi: true  },
 ];

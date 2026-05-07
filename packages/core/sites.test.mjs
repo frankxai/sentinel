@@ -37,7 +37,8 @@ test('loadSites: ids are unique', async () => {
 test('getSite: returns matching site', async () => {
   const site = await getSite('frankx-ai');
   assert.ok(site);
-  assert.equal(site.host, 'frankx.ai');
+  // Host is the canonical (www-prefixed for FrankX); apex is in altHosts
+  assert.match(site.host, /frankx\.ai$/);
 });
 
 test('getSite: returns undefined for unknown id', async () => {

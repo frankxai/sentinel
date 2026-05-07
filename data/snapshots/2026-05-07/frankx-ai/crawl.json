@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-05-07T07:25:27.296Z",
-  "host": "frankx.ai",
+  "fetchedAt": "2026-05-07T19:44:01.237Z",
+  "host": "www.frankx.ai",
   "routes": [
     {
       "route": "/",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/",
-      "redirected": true,
-      "ttfbMs": 3758,
-      "contentLength": 175466,
+      "redirected": false,
+      "ttfbMs": 1711,
+      "contentLength": 176907,
       "title": "FrankX — AI Architect &amp; Creator",
-      "description": "AI Systems Architect at Oracle. Creator of 12,000+ songs with Suno. Open-source AI tools, technical tutorials, and music production workflows.",
+      "description": "AI Architect at Oracle. Creator of 12,000+ songs with Suno. Open-source AI tools, technical tutorials, and music production workflows.",
       "canonical": "https://frankx.ai",
       "hreflang": [
         {
@@ -34,21 +34,21 @@
       "jsonLdValid": true,
       "og": {
         "title": "FrankX — AI Architect &amp; Creator",
-        "description": "AI Systems Architect at Oracle. Creator of 12,000+ songs with Suno. Open-source AI tools, technical tutorials, and music production workflows.",
+        "description": "AI Architect at Oracle. Creator of 12,000+ songs with Suno. Open-source AI tools, technical tutorials, and music production workflows.",
         "image": "https://frankx.ai/hero-homepage.png",
         "type": "website"
       }
     },
     {
       "route": "/os",
-      "status": 404,
+      "status": 200,
       "finalUrl": "https://www.frankx.ai/os",
-      "redirected": true,
-      "ttfbMs": 162,
-      "contentLength": 55205,
-      "title": "FrankX Intelligence Hub",
-      "description": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
-      "canonical": "https://frankx.ai",
+      "redirected": false,
+      "ttfbMs": 129,
+      "contentLength": 148390,
+      "title": "FrankX OS — Personal AI Operating System | FrankX",
+      "description": "The constellation of systems Frank Riemer uses to run an AI-augmented creator business. Watch OS, Workshop OS, Agentic Content Officer, ACOS, AI CoE Hub, Library OS, and the Build First AI Agent Funnel — one operating system.",
+      "canonical": "https://frankx.ai/os",
       "hreflang": [
         {
           "lang": "en",
@@ -60,15 +60,16 @@
         }
       ],
       "hasJsonLd": true,
-      "jsonLdScriptCount": 1,
+      "jsonLdScriptCount": 2,
       "jsonLdTypes": [
-        "Organization"
+        "Organization",
+        "WebSite"
       ],
       "jsonLdValid": true,
       "og": {
-        "title": "FrankX Intelligence Hub",
-        "description": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
-        "image": "https://frankx.ai/hero-homepage.png",
+        "title": "FrankX OS — Personal AI Operating System",
+        "description": "Seven interlocking modules. One CRM. One amplification loop. The operating system behind frankx.ai.",
+        "image": null,
         "type": "website"
       }
     },
@@ -76,9 +77,9 @@
       "route": "/library",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/library",
-      "redirected": true,
-      "ttfbMs": 302,
-      "contentLength": 301393,
+      "redirected": false,
+      "ttfbMs": 375,
+      "contentLength": 302906,
       "title": "Library | Book Reviews &amp; Key Insights | FrankX | FrankX",
       "description": "Curated book reviews with key insights from the best books on self-development, mindset, creativity, wealth, and the architecture of reality. Read the ideas that shaped our own books.",
       "canonical": "https://frankx.ai/library",
@@ -112,9 +113,9 @@
       "route": "/workshops",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/workshops",
-      "redirected": true,
-      "ttfbMs": 179,
-      "contentLength": 73445,
+      "redirected": false,
+      "ttfbMs": 249,
+      "contentLength": 74915,
       "title": "AI Workshops | FrankX | FrankX",
       "description": "Pre-built AI workshop templates for university professors, corporate trainers, and bootcamp instructors. Structured agendas, instructor notes, and resource packs included.",
       "canonical": "https://frankx.ai/workshops",
@@ -146,9 +147,9 @@
       "route": "/research",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/research",
-      "redirected": true,
-      "ttfbMs": 365,
-      "contentLength": 151181,
+      "redirected": false,
+      "ttfbMs": 474,
+      "contentLength": 152651,
       "title": "Research Intelligence Hub | FrankX.AI | FrankX",
       "description": "Validated research across enterprise AI, production patterns, multi-agent systems, and emerging technology. 135+ cross-referenced findings, 31 active research domains, 249+ verified sources.",
       "canonical": "https://frankx.ai/research",
@@ -180,9 +181,9 @@
       "route": "/papa",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/papa",
-      "redirected": true,
-      "ttfbMs": 190,
-      "contentLength": 76664,
+      "redirected": false,
+      "ttfbMs": 107,
+      "contentLength": 78177,
       "title": "Papa — Witali Riemer (1969–2018) | FrankX",
       "description": "Ein Sohn-Archiv für Witali Riemer. Wolgadeutsche Wurzeln, Pavlovka bis Seesen, und das Erbe, das er weitergegeben hat — auf Deutsch, Englisch, und Russisch.",
       "canonical": "https://frankx.ai/papa",
@@ -223,9 +224,9 @@
       "route": "/design",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/design",
-      "redirected": true,
-      "ttfbMs": 448,
-      "contentLength": 147806,
+      "redirected": false,
+      "ttfbMs": 86,
+      "contentLength": 149319,
       "title": "The FrankX Design System | Tokens · Taste · Source | FrankX",
       "description": "A dual-spectrum dark-first design system. Tokens machine-readable per Google Labs DESIGN.md spec; taste captured in a companion taste.md. Open source, version-controlled, recursive proof.",
       "canonical": "https://frankx.ai/design",
@@ -258,9 +259,9 @@
       "route": "/network",
       "status": 200,
       "finalUrl": "https://www.frankx.ai/network",
-      "redirected": true,
-      "ttfbMs": 155,
-      "contentLength": 545744,
+      "redirected": false,
+      "ttfbMs": 149,
+      "contentLength": 547257,
       "title": "Network — Every Page, Every Image · FrankX | FrankX",
       "description": "Every page, every image, every system on FrankX — connected. Browse 268 routes and 463 images as a list, graph, or 3D swarm.",
       "canonical": "https://frankx.ai/network",
@@ -288,15 +289,15 @@
       }
     },
     {
-      "route": "/start-here",
-      "status": 404,
-      "finalUrl": "https://www.frankx.ai/start-here",
-      "redirected": true,
-      "ttfbMs": 153,
-      "contentLength": 55205,
-      "title": "FrankX Intelligence Hub",
-      "description": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
-      "canonical": "https://frankx.ai",
+      "route": "/blog",
+      "status": 200,
+      "finalUrl": "https://www.frankx.ai/blog",
+      "redirected": false,
+      "ttfbMs": 876,
+      "contentLength": 2256173,
+      "title": "Creation Chronicles - Building Intelligence Systems | FrankX",
+      "description": "Inside the build. AI systems, creative workflows, and what&#x27;s actually shipping — from enterprise architecture to AI music production.",
+      "canonical": "https://frankx.ai/blog",
       "hreflang": [
         {
           "lang": "en",
@@ -308,28 +309,29 @@
         }
       ],
       "hasJsonLd": true,
-      "jsonLdScriptCount": 1,
+      "jsonLdScriptCount": 2,
       "jsonLdTypes": [
-        "Organization"
+        "Organization",
+        "FAQPage"
       ],
       "jsonLdValid": true,
       "og": {
-        "title": "FrankX Intelligence Hub",
-        "description": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
+        "title": "Creation Chronicles - Building Intelligence Systems",
+        "description": "Inside the build. AI systems, creative workflows, and what&#x27;s actually shipping — from enterprise architecture to AI music production.",
         "image": "https://frankx.ai/hero-homepage.png",
         "type": "website"
       }
     },
     {
-      "route": "/build",
-      "status": 404,
-      "finalUrl": "https://www.frankx.ai/build",
-      "redirected": true,
-      "ttfbMs": 164,
-      "contentLength": 55205,
-      "title": "FrankX Intelligence Hub",
-      "description": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
-      "canonical": "https://frankx.ai",
+      "route": "/about",
+      "status": 200,
+      "finalUrl": "https://www.frankx.ai/about",
+      "redirected": false,
+      "ttfbMs": 498,
+      "contentLength": 122809,
+      "title": "About Frank Riemer | AI Architect &amp; Creator | FrankX",
+      "description": "Enterprise AI Architect, creator of 12K+ AI songs, and builder of the Agentic Creator OS. AI systems, music production, and digital products.",
+      "canonical": "https://frankx.ai/about",
       "hreflang": [
         {
           "lang": "en",
@@ -341,14 +343,15 @@
         }
       ],
       "hasJsonLd": true,
-      "jsonLdScriptCount": 1,
+      "jsonLdScriptCount": 2,
       "jsonLdTypes": [
-        "Organization"
+        "Organization",
+        "FAQPage"
       ],
       "jsonLdValid": true,
       "og": {
-        "title": "FrankX Intelligence Hub",
-        "description": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
+        "title": "About Frank Riemer | AI Architect &amp; Creator",
+        "description": "Enterprise AI Architect, creator of 12K+ AI songs, and builder of the Agentic Creator OS. AI systems, music production, and digital products.",
         "image": "https://frankx.ai/hero-homepage.png",
         "type": "website"
       }

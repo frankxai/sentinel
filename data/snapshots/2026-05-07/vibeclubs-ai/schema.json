@@ -1,0 +1,61 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.771Z",
+  "host": "vibeclubs.ai",
+  "routes": [
+    {
+      "route": "/",
+      "scriptCount": 1,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "SoftwareApplication",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    },
+    {
+      "route": "/explore",
+      "scriptCount": 0,
+      "blocks": [],
+      "allValid": true
+    },
+    {
+      "route": "/playbook",
+      "scriptCount": 0,
+      "blocks": [],
+      "allValid": true
+    },
+    {
+      "route": "/start",
+      "scriptCount": 0,
+      "blocks": [],
+      "allValid": true
+    },
+    {
+      "route": "/extension",
+      "scriptCount": 0,
+      "blocks": [],
+      "allValid": true
+    },
+    {
+      "route": "/developers",
+      "scriptCount": 0,
+      "blocks": [],
+      "allValid": true
+    }
+  ]
+}

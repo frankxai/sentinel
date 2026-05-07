@@ -29,7 +29,7 @@ export async function collectOgQuality({ host, routes }) {
     const url = `https://${host}${route}`;
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'SentinelBot/0.2' },
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SentinelBot/0.2)' },
       });
       const html = await res.text();
       const head = html.slice(0, html.toLowerCase().indexOf('</head>') + 7);

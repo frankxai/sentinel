@@ -11,7 +11,7 @@ const SITEMAP_PATHS = ['/sitemap.xml', '/sitemap_index.xml', '/sitemap-0.xml'];
 async function fetchAttempt(url) {
   try {
     const res = await fetch(url, {
-      headers: { 'User-Agent': 'SentinelBot/0.2 (+https://github.com/frankxai/sentinel)' },
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SentinelBot/0.2)' },
     });
     if (!res.ok) return null;
     return await res.text();

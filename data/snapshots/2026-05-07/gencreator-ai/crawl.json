@@ -1,0 +1,265 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.195Z",
+  "host": "www.gencreator.ai",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/",
+      "redirected": false,
+      "ttfbMs": 349,
+      "contentLength": 96730,
+      "title": "GenCreator — The Operating System for AI-Native Creators",
+      "description": "Enterprise-grade AI, ported for creators. Build your own Personal AI Center of Excellence. Stop reacting to tools — start compounding your creative output.",
+      "canonical": "https://gencreator.ai",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/about",
+      "redirected": false,
+      "ttfbMs": 122,
+      "contentLength": 80449,
+      "title": "About Frank · GenCreator",
+      "description": "Frank Riemer — AI Architect. Built 40+ AI Centers of Excellence for Fortune 500 enterprises. Now ports the same architecture to creators, operators, and founders on gencreator.ai.",
+      "canonical": "https://gencreator.ai/about",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "Person"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/ask",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/ask",
+      "redirected": false,
+      "ttfbMs": 112,
+      "contentLength": 43681,
+      "title": "Ask GenCreator · GenCreator",
+      "description": "Ask anything about the OS, the 12 Principles, the persona stacks, the Studio, pricing — answered by an AI trained on the GenCreator docs.",
+      "canonical": "https://gencreator.ai/ask",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Ask GenCreator — AI-powered answers about the OS",
+        "description": "Answers grounded in the 12 Principles, 6 persona stacks, and the full product catalog.",
+        "image": "https://gencreator.ai/og?title=Ask+GenCreator&amp;eyebrow=Ask",
+        "type": null
+      }
+    },
+    {
+      "route": "/book",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/book",
+      "redirected": false,
+      "ttfbMs": 165,
+      "contentLength": 51745,
+      "title": "The Prompt Architecture Book — $17 · GenCreator",
+      "description": "One hundred and twenty pages on the anatomy of a working prompt. Seven roles, worked examples, a patterns library. Shipping May 2026.",
+      "canonical": "https://gencreator.ai/book",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/community",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/community",
+      "redirected": false,
+      "ttfbMs": 112,
+      "contentLength": 87069,
+      "title": "Community — three tiers, one operating system · GenCreator",
+      "description": "A free Lounge, a paid Circle, an applied Studio — and a five-stage transformation arc from Explorer to Shaper. Cohorts every month from June 2026.",
+      "canonical": "https://gencreator.ai/community",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/factory",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/factory",
+      "redirected": false,
+      "ttfbMs": 172,
+      "contentLength": 55156,
+      "title": "Factory — build your GenCreator stack · GenCreator",
+      "description": "Four questions in. A personalised AI stack out — grounded in our research, mapped to a Persona Stack, a cohort, a vault config, and the reports that back every recommendation.",
+      "canonical": "https://gencreator.ai/factory",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "WebApplication"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator Factory — build your stack",
+        "description": "A personalised AI stack from four questions. Every recommendation cites the lab report behind it.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/os",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/os",
+      "redirected": false,
+      "ttfbMs": 95,
+      "contentLength": 89510,
+      "title": "Product Catalog — The OS · GenCreator",
+      "description": "14 products across 4 tiers. Notion templates, prompt packs, persona stacks, and the full GenCreator OS.",
+      "canonical": "https://gencreator.ai/os",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 3,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "ItemList",
+        "FAQPage"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/principles",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/principles",
+      "redirected": false,
+      "ttfbMs": 98,
+      "contentLength": 60550,
+      "title": "The 12 Principles · GenCreator",
+      "description": "The operating manual for AI-Native Creators. Free, open, evolving. 12 principles that shape how we work with AI.",
+      "canonical": "https://gencreator.ai/principles",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "Article"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    },
+    {
+      "route": "/research",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/research",
+      "redirected": false,
+      "ttfbMs": 103,
+      "contentLength": 70146,
+      "title": "Research — applied lab reports on the personal AI stack · GenCreator",
+      "description": "Weekly applied research on stacks, models, and agent orchestration for AI-native creators. Hypothesis, method, results, takeaway. Replicable.",
+      "canonical": "https://gencreator.ai/research",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite",
+        "Blog"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Research — GenCreator",
+        "description": "Weekly applied research on the personal AI stack. Hypothesis, method, results.",
+        "image": null,
+        "type": null
+      }
+    },
+    {
+      "route": "/licenses",
+      "status": 200,
+      "finalUrl": "https://www.gencreator.ai/licenses",
+      "redirected": false,
+      "ttfbMs": 348,
+      "contentLength": 43471,
+      "title": "Licenses · GenCreator",
+      "description": "Open-source attributions and commercial license summary.",
+      "canonical": "https://gencreator.ai/licenses",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 1,
+      "jsonLdTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "GenCreator — The Operating System for AI-Native Creators",
+        "description": "Same 6-pillar CoE framework Fortune 500s pay $2M to design — ported for you at 1/5000th the cost.",
+        "image": "https://gencreator.ai/og",
+        "type": "website"
+      }
+    }
+  ]
+}

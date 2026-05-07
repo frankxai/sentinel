@@ -1,0 +1,71 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.772Z",
+  "host": "vibeclubs.ai",
+  "sitemapsFound": [
+    "/sitemap.xml"
+  ],
+  "foundPath": "/sitemap.xml",
+  "isIndex": false,
+  "urlCount": 14,
+  "coverage": [
+    {
+      "route": "/",
+      "inSitemap": true
+    },
+    {
+      "route": "/explore",
+      "inSitemap": true
+    },
+    {
+      "route": "/playbook",
+      "inSitemap": true
+    },
+    {
+      "route": "/start",
+      "inSitemap": true
+    },
+    {
+      "route": "/extension",
+      "inSitemap": true
+    },
+    {
+      "route": "/developers",
+      "inSitemap": true
+    }
+  ],
+  "missingFromSitemap": [],
+  "sample": [
+    "https://vibeclubs.ai/",
+    "https://vibeclubs.ai/explore",
+    "https://vibeclubs.ai/start",
+    "https://vibeclubs.ai/extension",
+    "https://vibeclubs.ai/developers",
+    "https://vibeclubs.ai/playbook",
+    "https://vibeclubs.ai/signin",
+    "https://vibeclubs.ai/privacy",
+    "https://vibeclubs.ai/terms",
+    "https://vibeclubs.ai/playbook/what-is-a-vibeclub"
+  ],
+  "lastmodSample": [
+    {
+      "url": "https://vibeclubs.ai/",
+      "lastmod": "2026-05-05T00:43:16.412Z"
+    },
+    {
+      "url": "https://vibeclubs.ai/explore",
+      "lastmod": "2026-05-05T00:43:16.412Z"
+    },
+    {
+      "url": "https://vibeclubs.ai/start",
+      "lastmod": "2026-05-05T00:43:16.412Z"
+    },
+    {
+      "url": "https://vibeclubs.ai/extension",
+      "lastmod": "2026-05-05T00:43:16.412Z"
+    },
+    {
+      "url": "https://vibeclubs.ai/developers",
+      "lastmod": "2026-05-05T00:43:16.412Z"
+    }
+  ]
+}

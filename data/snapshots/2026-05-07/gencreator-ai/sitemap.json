@@ -1,0 +1,87 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.197Z",
+  "host": "www.gencreator.ai",
+  "sitemapsFound": [
+    "/sitemap.xml"
+  ],
+  "foundPath": "/sitemap.xml",
+  "isIndex": false,
+  "urlCount": 41,
+  "coverage": [
+    {
+      "route": "/",
+      "inSitemap": true
+    },
+    {
+      "route": "/about",
+      "inSitemap": true
+    },
+    {
+      "route": "/ask",
+      "inSitemap": true
+    },
+    {
+      "route": "/book",
+      "inSitemap": true
+    },
+    {
+      "route": "/community",
+      "inSitemap": true
+    },
+    {
+      "route": "/factory",
+      "inSitemap": true
+    },
+    {
+      "route": "/os",
+      "inSitemap": true
+    },
+    {
+      "route": "/principles",
+      "inSitemap": true
+    },
+    {
+      "route": "/research",
+      "inSitemap": true
+    },
+    {
+      "route": "/licenses",
+      "inSitemap": true
+    }
+  ],
+  "missingFromSitemap": [],
+  "sample": [
+    "https://gencreator.ai",
+    "https://gencreator.ai/research",
+    "https://gencreator.ai/research/generative-ai-stack",
+    "https://gencreator.ai/research/generative-ai-stack/contribute",
+    "https://gencreator.ai/research/personal-ai-ceo",
+    "https://gencreator.ai/research/personal-ai-ceo/contribute",
+    "https://gencreator.ai/research/sovereign-ai-system",
+    "https://gencreator.ai/research/sovereign-ai-system/contribute",
+    "https://gencreator.ai/research/generative-culture",
+    "https://gencreator.ai/research/generative-culture/contribute"
+  ],
+  "lastmodSample": [
+    {
+      "url": "https://gencreator.ai",
+      "lastmod": "2026-05-05T00:31:04.413Z"
+    },
+    {
+      "url": "https://gencreator.ai/research",
+      "lastmod": "2026-05-05T00:31:04.413Z"
+    },
+    {
+      "url": "https://gencreator.ai/research/generative-ai-stack",
+      "lastmod": "2026-05-05T00:31:04.413Z"
+    },
+    {
+      "url": "https://gencreator.ai/research/generative-ai-stack/contribute",
+      "lastmod": "2026-05-05T00:31:04.413Z"
+    },
+    {
+      "url": "https://gencreator.ai/research/personal-ai-ceo",
+      "lastmod": "2026-05-05T00:31:04.413Z"
+    }
+  ]
+}

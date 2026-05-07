@@ -237,6 +237,20 @@ async function runSensorsForSite(site, sensorIds) {
       log.ok(`  links → ${data.orphans?.length ?? 0} orphans · ${data.hubs?.length ?? 0} hubs`);
     })());
   }
+  if (sensorIds.includes('ai-citation')) {
+    tasks.push((async () => {
+      log.info(`  citation …`);
+      const data = await sensors.collectAiCitation({
+        host: site.host,
+        targetQueries: site.targetQueries ?? [],
+        brandTerms: [site.name],
+      });
+      await writeSnapshot({ siteId: site.id, dimension: 'citation', data, date });
+      const s = data.summary;
+      if (s?.probedQueries === 0) log.dim(`  citation → no probes yet (templates emitted)`);
+      else log.ok(`  citation → ${s.greenQueries}/${s.probedQueries} queries green (${Math.round(s.successRate * 100)}%)`);
+    })());
+  }
 
   // Run sensors in parallel — they're independent
   await Promise.allSettled(tasks);

@@ -1,0 +1,15 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.774Z",
+  "host": "vibeclubs.ai",
+  "protocol": "TLSv1.3",
+  "issuer": "R13",
+  "subject": "*.vibeclubs.ai",
+  "sans": [
+    "*.vibeclubs.ai",
+    "DNS:vibeclubs.ai"
+  ],
+  "validFrom": "2026-04-19T04:34:44.000Z",
+  "validTo": "2026-07-18T04:34:43.000Z",
+  "daysUntilExpiry": 71,
+  "verdict": "green"
+}

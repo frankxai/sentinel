@@ -1,0 +1,14 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.125Z",
+  "host": "www.arcanea.ai",
+  "protocol": "TLSv1.3",
+  "issuer": "R12",
+  "subject": "www.arcanea.ai",
+  "sans": [
+    "www.arcanea.ai"
+  ],
+  "validFrom": "2026-04-24T08:41:51.000Z",
+  "validTo": "2026-07-23T08:41:50.000Z",
+  "daysUntilExpiry": 76,
+  "verdict": "green"
+}

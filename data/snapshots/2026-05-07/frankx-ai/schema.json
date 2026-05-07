@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-05-07T07:25:27.770Z",
-  "host": "frankx.ai",
+  "fetchedAt": "2026-05-07T19:44:01.576Z",
+  "host": "www.frankx.ai",
   "routes": [
     {
       "route": "/",
@@ -41,11 +41,17 @@
     },
     {
       "route": "/os",
-      "scriptCount": 1,
+      "scriptCount": 2,
       "blocks": [
         {
           "valid": true,
           "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
           "known": true,
           "missing": []
         }
@@ -185,12 +191,18 @@
       "allValid": true
     },
     {
-      "route": "/start-here",
-      "scriptCount": 1,
+      "route": "/blog",
+      "scriptCount": 2,
       "blocks": [
         {
           "valid": true,
           "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "FAQPage",
           "known": true,
           "missing": []
         }
@@ -198,12 +210,18 @@
       "allValid": true
     },
     {
-      "route": "/build",
-      "scriptCount": 1,
+      "route": "/about",
+      "scriptCount": 2,
       "blocks": [
         {
           "valid": true,
           "type": "Organization",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "FAQPage",
           "known": true,
           "missing": []
         }

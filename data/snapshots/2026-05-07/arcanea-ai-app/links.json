@@ -1,0 +1,58 @@
+{
+  "fetchedAt": "2026-05-07T19:44:43.277Z",
+  "host": "arcanea-ai-appx.vercel.app",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "outboundCount": 33,
+      "outbound": [
+        "/",
+        "/chat",
+        "/gallery",
+        "/academy",
+        "/blog",
+        "/pricing",
+        "/create",
+        "/imagine",
+        "/studio",
+        "/worlds",
+        "/forge",
+        "/agents",
+        "/library",
+        "/lore",
+        "/factions",
+        "/showcase",
+        "/community-hub",
+        "/templates",
+        "/protocol",
+        "/apps",
+        "/integrations",
+        "/storage",
+        "/distribute",
+        "/teams",
+        "/developers",
+        "/academy/courses",
+        "/models",
+        "/starlight-intelligence",
+        "/about",
+        "/roadmap",
+        "/contact",
+        "/terms",
+        "/privacy"
+      ]
+    }
+  ],
+  "graph": [
+    {
+      "route": "/",
+      "inboundCount": 1,
+      "inboundFrom": [
+        "/"
+      ],
+      "orphan": false
+    }
+  ],
+  "orphans": [],
+  "hubs": []
+}

@@ -1,0 +1,162 @@
+{
+  "fetchedAt": "2026-05-07T19:44:38.773Z",
+  "host": "vibeclubs.ai",
+  "url": "https://vibeclubs.ai/robots.txt",
+  "length": 144,
+  "groupCount": 1,
+  "sitemapDeclarations": [
+    "https://vibeclubs.ai/sitemap.xml"
+  ],
+  "aiBots": {
+    "GPTBot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "ChatGPT-User": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "OAI-SearchBot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "ClaudeBot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "Claude-Web": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "anthropic-ai": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "PerplexityBot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "Perplexity-User": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "Google-Extended": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "CCBot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "cohere-ai": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "Applebot-Extended": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "Bytespider": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "Diffbot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "FacebookBot": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    },
+    "meta-externalagent": {
+      "state": "partial",
+      "disallows": [
+        "/api/",
+        "/auth/",
+        "/signin"
+      ],
+      "via": "wildcard"
+    }
+  },
+  "summary": {
+    "blocked": 0,
+    "partial": 16,
+    "allowed": 0,
+    "noRule": 0
+  }
+}

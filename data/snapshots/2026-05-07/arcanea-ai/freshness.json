@@ -1,0 +1,138 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.120Z",
+  "siteId": "arcanea-ai",
+  "routes": [
+    {
+      "route": "/",
+      "file": "app//page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/about",
+      "file": "app/about/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/academy",
+      "file": "app/academy/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/agents",
+      "file": "app/agents/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/apps",
+      "file": "app/apps/page.tsx",
+      "lastCommit": "",
+      "ageDays": null,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/blog",
+      "file": "app/blog/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/community-hub",
+      "file": "app/community-hub/page.tsx",
+      "lastCommit": "",
+      "ageDays": null,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/create",
+      "file": "app/create/page.tsx",
+      "lastCommit": "",
+      "ageDays": null,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/forge",
+      "file": "app/forge/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/library",
+      "file": "app/library/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/",
+        "maxAgeDays": 60,
+        "reason": "Default"
+      },
+      "verdict": "green"
+    },
+    {
+      "route": "/lore",
+      "file": "app/lore/page.tsx",
+      "lastCommit": "2026-04-13T13:50:53+02:00",
+      "ageDays": 24,
+      "rule": {
+        "pattern": "/lore",
+        "maxAgeDays": null,
+        "reason": "Foundational mythology"
+      },
+      "verdict": "green"
+    }
+  ]
+}

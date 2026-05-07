@@ -1,0 +1,32 @@
+{
+  "fetchedAt": "2026-05-07T19:44:43.272Z",
+  "host": "arcanea-ai-appx.vercel.app",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "finalUrl": "https://arcanea-ai-appx.vercel.app/",
+      "redirected": false,
+      "ttfbMs": 515,
+      "contentLength": 98896,
+      "title": "Arcanea™ — Creative Intelligence Platform",
+      "description": "A creative multiverse: chat with AI, build fantasy worlds, share what you make, and turn imagination into products. 190K+ words of creative philosophy. Free to start.",
+      "canonical": "https://arcanea.ai",
+      "hreflang": [],
+      "hasJsonLd": true,
+      "jsonLdScriptCount": 2,
+      "jsonLdTypes": [
+        "WebApplication",
+        "WebSite",
+        "Organization"
+      ],
+      "jsonLdValid": true,
+      "og": {
+        "title": "Arcanea — Creative Intelligence Platform",
+        "description": "Creative AI partners, a philosophy library, and creation studio in one platform.",
+        "image": "https://arcanea.ai/opengraph-image?f418b139b3751c53",
+        "type": "website"
+      }
+    }
+  ]
+}

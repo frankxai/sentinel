@@ -72,7 +72,7 @@ export async function collectSchema({ host, routes }) {
     const url = `https://${host}${route}`;
     try {
       const res = await fetch(url, {
-        headers: { 'User-Agent': 'SentinelBot/0.1' },
+        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SentinelBot/0.2)' },
       });
       const html = await res.text();
       const scripts = [];

@@ -1,0 +1,258 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.123Z",
+  "host": "www.arcanea.ai",
+  "url": "https://www.arcanea.ai/robots.txt",
+  "length": 265,
+  "groupCount": 1,
+  "sitemapDeclarations": [
+    "https://arcanea.ai/sitemap.xml"
+  ],
+  "aiBots": {
+    "GPTBot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "ChatGPT-User": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "OAI-SearchBot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "ClaudeBot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "Claude-Web": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "anthropic-ai": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "PerplexityBot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "Perplexity-User": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "Google-Extended": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "CCBot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "cohere-ai": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "Applebot-Extended": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "Bytespider": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "Diffbot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "FacebookBot": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    },
+    "meta-externalagent": {
+      "state": "partial",
+      "disallows": [
+        "/private/",
+        "/api/",
+        "/_next/",
+        "/auth/",
+        "/dashboard/",
+        "/settings/",
+        "/onboarding/",
+        "/command/",
+        "/profile/edit/"
+      ],
+      "via": "wildcard"
+    }
+  },
+  "summary": {
+    "blocked": 0,
+    "partial": 16,
+    "allowed": 0,
+    "noRule": 0
+  }
+}

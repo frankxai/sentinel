@@ -1,0 +1,163 @@
+{
+  "fetchedAt": "2026-05-07T19:44:11.127Z",
+  "host": "www.arcanea.ai",
+  "routes": [
+    {
+      "route": "/",
+      "ogImage": "https://arcanea.ai/opengraph-image?f418b139b3751c53",
+      "ogTitle": "Arcanea — Creative Intelligence Platform",
+      "ogDescription": "Creative AI partners, a philosophy library, and creation studio in one platform.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/png",
+        "contentLength": 104583
+      },
+      "issues": []
+    },
+    {
+      "route": "/about",
+      "ogImage": "https://arcanea.ai/guardians/v3/shinkami-hero-v3.webp",
+      "ogTitle": "About Arcanea — The Creative Multiverse",
+      "ogDescription": "Chat with AI. Build fantasy worlds. Share what you make. Turn imagination into products. Six layers, one creative multiverse.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/webp",
+        "contentLength": 286034
+      },
+      "issues": [
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/academy",
+      "ogImage": null,
+      "ogTitle": "Academy — Master the Ten Gates — Arcanea",
+      "ogDescription": "Master the art of world-building through the Ten Gates. Structured courses, exercises, and creative progression from Apprentice to Luminor.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/agents",
+      "ogImage": null,
+      "ogTitle": "Arcanea Agents — AI That Creates For You",
+      "ogDescription": "Autonomous AI agents for creators. Write, build, compose, design — powered by the Ten Gates.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/apps",
+      "ogImage": null,
+      "ogTitle": "Apps — Install once. Create forever. — Arcanea",
+      "ogDescription": "One-click connectors to the tools you already use. AI models, game engines, social channels, storage — your creative stack, wired together.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/blog",
+      "ogImage": null,
+      "ogTitle": "Blog — Arcanea Intelligence",
+      "ogDescription": "Insights on AI-native creation, world-building frameworks, and the future of creative intelligence.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/community-hub",
+      "ogImage": null,
+      "ogTitle": "Community Hub — Where Arcanean creators gather — Arcanea",
+      "ogDescription": "Join the Discord, explore Reddit, subscribe via Whop. Creator showcases, leaderboards, events, and the full Arcanea community layer.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/create",
+      "ogImage": null,
+      "ogTitle": "Create — Start building — Arcanea",
+      "ogDescription": "Start from a template or build from scratch. Worlds, characters, stories, agents, music, images — all in one place.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/forge",
+      "ogImage": "https://arcanea.ai/guardians/v3/draconia-hero-v3.webp",
+      "ogTitle": "The Forge — Luminors &amp; Companions",
+      "ogDescription": "Two creation flows, one place. Forge a Luminor intelligence or summon a bonded Companion. Together they become your creative signature on Arcanea.",
+      "ogType": "website",
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/webp",
+        "contentLength": 186638
+      },
+      "issues": []
+    },
+    {
+      "route": "/library",
+      "ogImage": "https://arcanea.ai/guardians/v3/maylinn-hero-v3.webp",
+      "ogTitle": "Library of Arcanea",
+      "ogDescription": "190K+ words of original philosophy, poetry, legend, and practice for creators across 20 collections. Equipment for living.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": {
+        "ok": true,
+        "status": 200,
+        "contentType": "image/webp",
+        "contentLength": 62404
+      },
+      "issues": [
+        "no-og-type"
+      ]
+    },
+    {
+      "route": "/lore",
+      "ogImage": null,
+      "ogTitle": "Lore of Arcanea | The Living Mythology",
+      "ogDescription": "Explore the cosmic origins and sacred wisdom of Arcanea.",
+      "ogType": null,
+      "twitterCard": "summary_large_image",
+      "imageHead": null,
+      "issues": [
+        "no-og-image",
+        "no-og-type"
+      ]
+    }
+  ],
+  "distinctImages": 4,
+  "duplicateGroups": []
+}

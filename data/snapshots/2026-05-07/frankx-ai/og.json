@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-05-07T07:25:27.821Z",
-  "host": "frankx.ai",
+  "fetchedAt": "2026-05-07T19:44:01.614Z",
+  "host": "www.frankx.ai",
   "routes": [
     {
       "route": "/",
       "ogImage": "https://frankx.ai/hero-homepage.png",
       "ogTitle": "FrankX — AI Architect &amp; Creator",
-      "ogDescription": "AI Systems Architect at Oracle. Creator of 12,000+ songs with Suno. Open-source AI tools, technical tutorials, and music production workflows.",
+      "ogDescription": "AI Architect at Oracle. Creator of 12,000+ songs with Suno. Open-source AI tools, technical tutorials, and music production workflows.",
       "ogType": "website",
       "twitterCard": "summary_large_image",
       "imageHead": {
@@ -19,19 +19,14 @@
     },
     {
       "route": "/os",
-      "ogImage": "https://frankx.ai/hero-homepage.png",
-      "ogTitle": "FrankX Intelligence Hub",
-      "ogDescription": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
+      "ogImage": null,
+      "ogTitle": "FrankX OS — Personal AI Operating System",
+      "ogDescription": "Seven interlocking modules. One CRM. One amplification loop. The operating system behind frankx.ai.",
       "ogType": "website",
       "twitterCard": "summary_large_image",
-      "imageHead": {
-        "ok": true,
-        "status": 200,
-        "contentType": "image/png",
-        "contentLength": 1120994
-      },
+      "imageHead": null,
       "issues": [
-        "og-image-duplicate"
+        "no-og-image"
       ]
     },
     {
@@ -115,10 +110,10 @@
       ]
     },
     {
-      "route": "/start-here",
+      "route": "/blog",
       "ogImage": "https://frankx.ai/hero-homepage.png",
-      "ogTitle": "FrankX Intelligence Hub",
-      "ogDescription": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
+      "ogTitle": "Creation Chronicles - Building Intelligence Systems",
+      "ogDescription": "Inside the build. AI systems, creative workflows, and what&#x27;s actually shipping — from enterprise architecture to AI music production.",
       "ogType": "website",
       "twitterCard": "summary_large_image",
       "imageHead": {
@@ -132,10 +127,10 @@
       ]
     },
     {
-      "route": "/build",
+      "route": "/about",
       "ogImage": "https://frankx.ai/hero-homepage.png",
-      "ogTitle": "FrankX Intelligence Hub",
-      "ogDescription": "AI Architect and Music Creator. Building intelligent systems, tools, and workflows for creators who ship.",
+      "ogTitle": "About Frank Riemer | AI Architect &amp; Creator",
+      "ogDescription": "Enterprise AI Architect, creator of 12K+ AI songs, and builder of the Agentic Creator OS. AI systems, music production, and digital products.",
       "ogType": "website",
       "twitterCard": "summary_large_image",
       "imageHead": {
@@ -155,13 +150,6 @@
       "image": "https://frankx.ai/hero-homepage.png",
       "routes": [
         "/",
-        "/os"
-      ]
-    },
-    {
-      "image": "https://frankx.ai/hero-homepage.png",
-      "routes": [
-        "/",
         "/workshops"
       ]
     },
@@ -169,14 +157,14 @@
       "image": "https://frankx.ai/hero-homepage.png",
       "routes": [
         "/",
-        "/start-here"
+        "/blog"
       ]
     },
     {
       "image": "https://frankx.ai/hero-homepage.png",
       "routes": [
         "/",
-        "/build"
+        "/about"
       ]
     }
   ]

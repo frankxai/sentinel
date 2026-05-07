@@ -1,0 +1,549 @@
+{
+  "fetchedAt": "2026-05-07T19:44:22.200Z",
+  "host": "www.gencreator.ai",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "outboundCount": 30,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses",
+        "/community/cohorts/june-2026",
+        "/research/generative-ai-stack",
+        "/research/personal-ai-ceo",
+        "/research/sovereign-ai-system",
+        "/research/generative-culture",
+        "/research/feed.xml",
+        "/research/personal-coe-six-pillars",
+        "/research/claude-vs-gemini-long-form",
+        "/research/mcp-failures-in-production",
+        "/research/source-pulse-cohort-rituals",
+        "/research/three-agent-orchestration-patterns"
+      ]
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses"
+      ]
+    },
+    {
+      "route": "/ask",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses"
+      ]
+    },
+    {
+      "route": "/book",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses"
+      ]
+    },
+    {
+      "route": "/community",
+      "status": 200,
+      "outboundCount": 22,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses",
+        "/community/cohorts/june-2026",
+        "/community/cohorts/july-2026",
+        "/community/cohorts/august-2026"
+      ]
+    },
+    {
+      "route": "/factory",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses"
+      ]
+    },
+    {
+      "route": "/os",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses"
+      ]
+    },
+    {
+      "route": "/principles",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses"
+      ]
+    },
+    {
+      "route": "/research",
+      "status": 200,
+      "outboundCount": 28,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/terms",
+        "/licenses",
+        "/research/generative-ai-stack",
+        "/research/personal-ai-ceo",
+        "/research/sovereign-ai-system",
+        "/research/generative-culture",
+        "/research/personal-coe-six-pillars",
+        "/research/claude-vs-gemini-long-form",
+        "/research/three-agent-orchestration-patterns",
+        "/research/mcp-failures-in-production",
+        "/research/source-pulse-cohort-rituals"
+      ]
+    },
+    {
+      "route": "/licenses",
+      "status": 200,
+      "outboundCount": 19,
+      "outbound": [
+        "/",
+        "/research",
+        "/factory",
+        "/community",
+        "/studio",
+        "/about",
+        "/sign-in",
+        "/start",
+        "/terms",
+        "/os",
+        "/book",
+        "/sprint",
+        "/stacks",
+        "/studio/apply",
+        "/principles",
+        "/ask",
+        "/llms.txt",
+        "/privacy",
+        "/licenses"
+      ]
+    }
+  ],
+  "graph": [
+    {
+      "route": "/",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/about",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/ask",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/book",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/community",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/factory",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/os",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/principles",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/research",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/licenses",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    }
+  ],
+  "orphans": [],
+  "hubs": [
+    {
+      "route": "/",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/about",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/ask",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/book",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    },
+    {
+      "route": "/community",
+      "inboundCount": 10,
+      "inboundFrom": [
+        "/",
+        "/about",
+        "/ask",
+        "/book",
+        "/community",
+        "/factory",
+        "/os",
+        "/principles",
+        "/research",
+        "/licenses"
+      ],
+      "orphan": false
+    }
+  ]
+}

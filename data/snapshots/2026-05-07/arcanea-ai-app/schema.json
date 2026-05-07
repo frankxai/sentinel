@@ -1,0 +1,31 @@
+{
+  "fetchedAt": "2026-05-07T19:44:43.274Z",
+  "host": "arcanea-ai-appx.vercel.app",
+  "routes": [
+    {
+      "route": "/",
+      "scriptCount": 2,
+      "blocks": [
+        {
+          "valid": true,
+          "type": "WebApplication",
+          "known": false,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "WebSite",
+          "known": true,
+          "missing": []
+        },
+        {
+          "valid": true,
+          "type": "Organization",
+          "known": true,
+          "missing": []
+        }
+      ],
+      "allValid": true
+    }
+  ]
+}

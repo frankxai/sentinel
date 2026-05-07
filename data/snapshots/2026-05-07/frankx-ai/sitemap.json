@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-05-07T07:25:27.778Z",
-  "host": "frankx.ai",
+  "fetchedAt": "2026-05-07T19:44:01.585Z",
+  "host": "www.frankx.ai",
   "sitemapsFound": [
     "/sitemap.xml"
   ],
   "foundPath": "/sitemap.xml",
   "isIndex": false,
-  "urlCount": 323,
+  "urlCount": 359,
   "coverage": [
     {
       "route": "/",
@@ -14,11 +14,11 @@
     },
     {
       "route": "/os",
-      "inSitemap": false
+      "inSitemap": true
     },
     {
       "route": "/library",
-      "inSitemap": false
+      "inSitemap": true
     },
     {
       "route": "/workshops",
@@ -41,21 +41,17 @@
       "inSitemap": false
     },
     {
-      "route": "/start-here",
-      "inSitemap": false
+      "route": "/blog",
+      "inSitemap": true
     },
     {
-      "route": "/build",
-      "inSitemap": false
+      "route": "/about",
+      "inSitemap": true
     }
   ],
   "missingFromSitemap": [
-    "/os",
-    "/library",
     "/design",
-    "/network",
-    "/start-here",
-    "/build"
+    "/network"
   ],
   "sample": [
     "https://frankx.ai",
@@ -72,23 +68,23 @@
   "lastmodSample": [
     {
       "url": "https://frankx.ai",
-      "lastmod": "2026-05-05T10:00:08.222Z"
+      "lastmod": "2026-05-07T16:20:19.315Z"
     },
     {
       "url": "https://frankx.ai/about",
-      "lastmod": "2026-05-05T10:00:08.222Z"
+      "lastmod": "2026-05-07T16:20:19.315Z"
     },
     {
       "url": "https://frankx.ai/blog",
-      "lastmod": "2026-05-05T10:00:08.222Z"
+      "lastmod": "2026-05-07T16:20:19.315Z"
     },
     {
       "url": "https://frankx.ai/products",
-      "lastmod": "2026-05-05T10:00:08.222Z"
+      "lastmod": "2026-05-07T16:20:19.315Z"
     },
     {
       "url": "https://frankx.ai/prompt-library",
-      "lastmod": "2026-05-05T10:00:08.222Z"
+      "lastmod": "2026-05-07T16:20:19.315Z"
     }
   ]
 }
