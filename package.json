@@ -1,6 +1,6 @@
 {
   "name": "@frankxai/sentinel",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "A standing AI agency for creator portfolios. Sensors, judges, synthesizers, and surfaces — measuring excellence across every property you ship.",
   "type": "module",
   "license": "MIT",

@@ -1,4 +1,4 @@
-# Sentinel
+# Sentinel System
 
 > A standing AI agency for creator portfolios.
 
@@ -128,7 +128,7 @@ Built on Node's `node:test` runner. Zero dependencies. Tests live as `*.test.mjs
 
 ## Status
 
-**v0.3** — bootstrapped 2026-05-07. 12 sensors operational. 8 judge prompts. Autonomous Claude runner with prompt caching + cost telemetry. AI citation probe (Perplexity API auto + AIO/ChatGPT/Claude manual). SIS Memory Palace write integration. Daily brief with regression detection, sparkline trends, top-actions ranking. 36 tests. First public push 2026-05-08.
+**v0.3.0** — bootstrapped 2026-05-07. 12 sensors operational. 8 judge prompts. Autonomous Claude runner with prompt caching + cost telemetry. AI citation probe (Perplexity API auto + AIO/ChatGPT/Claude manual). SIS Memory Palace write integration. Daily brief with regression detection, sparkline trends, top-actions ranking. 36 tests. First public push 2026-05-08.
 
 Roadmap in [`docs/PLAYBOOK.md`](docs/PLAYBOOK.md). Won't ship v1.0 until 60 days running on a real portfolio.
 

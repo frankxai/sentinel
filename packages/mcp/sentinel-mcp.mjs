@@ -35,7 +35,7 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const server = new Server(
-  { name: 'sentinel', version: '0.1.0' },
+  { name: 'sentinel', version: '0.3.0' },
   { capabilities: { tools: {} } }
 );
 
